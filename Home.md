@@ -11,3 +11,9 @@
 - [ ] Vanilla
 - [ ] iTerm
 - [ ] VSCode
+- [ ] Anaconda
+
+# Command Line
+- [ ] Get dotfiles
+- [ ] Brew
+- [ ] Neovim
