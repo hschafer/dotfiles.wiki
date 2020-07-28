@@ -1,1 +1,11 @@
-Welcome to the dotfiles wiki!
+# Applications 
+- [ ] 1Password
+- [ ] Google Chrome (beta)
+  * Sign in to sync extensions and bookmarks
+  * Set default browswer
+- [ ] Fantastical
+- [ ] Magnet
+- [ ] Slack
+- [ ] Paprika
+- [ ] Authy
+- [ ] Vanilla
