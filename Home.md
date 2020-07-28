@@ -9,3 +9,5 @@
 - [ ] Paprika
 - [ ] Authy
 - [ ] Vanilla
+- [ ] iTerm
+- [ ] VSCode
