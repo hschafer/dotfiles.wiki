@@ -12,6 +12,7 @@
 - [ ] iTerm
 - [ ] VSCode
 - [ ] Anaconda
+  * Setup condo CLI
 - [ ] Notion
 
 # Command Line
@@ -19,3 +20,5 @@
 - [ ] Brew
 - [ ] Neovim
 - [ ] thefuck
+- [ ] tmux
+- [ ] tmuxinator
