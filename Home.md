@@ -1,3 +1,4 @@
+Pretty good starter reference for dev setup [here](https://sourabhbajaj.com/mac-setup/Git/gitignore.html)
 # Applications 
 - [ ] 1Password
 - [ ] Google Chrome (beta)
