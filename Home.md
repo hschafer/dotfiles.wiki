@@ -12,6 +12,7 @@
 - [ ] iTerm
 - [ ] VSCode
 - [ ] Anaconda
+- [ ] Notion
 
 # Command Line
 - [ ] Get dotfiles
