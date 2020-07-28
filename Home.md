@@ -16,6 +16,7 @@ Pretty good starter reference for dev setup [here](https://sourabhbajaj.com/mac-
   * Setup condo CLI
 - [ ] Notion
 - [ ] Spotify
+- [ ] Microsoft Office
 
 # Command Line
 - [ ] Get dotfiles
