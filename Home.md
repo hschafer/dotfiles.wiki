@@ -15,6 +15,7 @@ Pretty good starter reference for dev setup [here](https://sourabhbajaj.com/mac-
 - [ ] Anaconda
   * Setup condo CLI
 - [ ] Notion
+- [ ] Spotify
 
 # Command Line
 - [ ] Get dotfiles
