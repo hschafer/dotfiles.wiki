@@ -18,3 +18,4 @@
 - [ ] Get dotfiles
 - [ ] Brew
 - [ ] Neovim
+- [ ] thefuck
