@@ -6,6 +6,7 @@ Pretty good starter reference for dev setup [here](https://sourabhbajaj.com/mac-
   * Set default browswer
 - [ ] Fantastical
 - [ ] Magnet
+- [ ] Flux
 - [ ] Slack
 - [ ] Paprika
 - [ ] Authy
