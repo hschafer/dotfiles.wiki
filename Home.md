@@ -18,6 +18,7 @@ Pretty good starter reference for dev setup [here](https://sourabhbajaj.com/mac-
 - [ ] Notion
 - [ ] Spotify
 - [ ] Microsoft Office
+- [ ] Skim
 
 # Command Line
 - [ ] Get dotfiles
