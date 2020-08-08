@@ -19,6 +19,8 @@ Pretty good starter reference for dev setup [here](https://sourabhbajaj.com/mac-
 - [ ] Spotify
 - [ ] Microsoft Office
 - [ ] Skim
+- [ ] Anki
+  * [Redesign add-on](https://ankiweb.net/shared/info/1914733489)
 
 # Command Line
 - [ ] Get dotfiles
