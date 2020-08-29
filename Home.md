@@ -21,6 +21,7 @@ Pretty good starter reference for dev setup [here](https://sourabhbajaj.com/mac-
 - [ ] Skim
 - [ ] Anki
   * [Redesign add-on](https://ankiweb.net/shared/info/1914733489)
+- [ ] TunnelBear
 
 # Command Line
 - [ ] Get dotfiles
